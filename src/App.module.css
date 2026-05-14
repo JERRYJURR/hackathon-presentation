@@ -1,0 +1,87 @@
+.root {
+  width: 100vw;
+  height: 100vh;
+  background: #0a0a0b;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.stage {
+  position: relative;
+  width: min(calc(100vw - 48px), calc((100vh - 48px) * 16 / 9));
+  aspect-ratio: 16 / 9;
+  background: #f4f4f5;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.5);
+}
+
+.stage:fullscreen {
+  width: 100vw;
+  height: 100vh;
+  border-radius: 0;
+  padding: 0;
+}
+
+.hud {
+  position: absolute;
+  top: 20px;
+  left: 24px;
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  font-family: "IBM Plex Mono", monospace;
+  color: rgba(24, 24, 27, 0.55);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.hudCount {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: rgba(24, 24, 27, 0.85);
+}
+
+.hudDivider {
+  margin: 0 4px;
+  color: rgba(24, 24, 27, 0.3);
+}
+
+.hudStep {
+  font-size: 11px;
+  color: rgba(24, 24, 27, 0.4);
+}
+
+.hint {
+  position: absolute;
+  bottom: 20px;
+  right: 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "IBM Plex Mono", monospace;
+  color: rgba(24, 24, 27, 0.45);
+  font-size: 11px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.hint kbd {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 1px solid rgba(24, 24, 27, 0.15);
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 11px;
+  color: rgba(24, 24, 27, 0.7);
+}
+
+.hintSep {
+  color: rgba(24, 24, 27, 0.25);
+}
